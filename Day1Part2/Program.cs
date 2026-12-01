@@ -47,6 +47,9 @@
             int result = leastRecurringId[0] * leastRecurringId[1] * leastRecurringId[2];
             Console.WriteLine(result);
 
+
+            //Print leastRecurringId as quick visual check
+            Console.WriteLine("Least frequent Id's");
             foreach (int id in leastRecurringId)
             {
                 Console.WriteLine(id + " " + idCount[id.ToString()]);
