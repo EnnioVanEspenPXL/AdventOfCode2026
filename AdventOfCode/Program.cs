@@ -47,13 +47,11 @@
             int result = mostRecurringIds[0] * mostRecurringIds[1] * mostRecurringIds[2];
             Console.WriteLine(result);
 
-            //Print most recurring Id's
-            Console.WriteLine("Least recurring Id's");
             foreach (int id in mostRecurringIds)
             {
-                Console.WriteLine(id + " " + idCount[id.ToString()]);
+                Console.WriteLine(id+ " " + idCount[id.ToString()]);
             }
-
+            
         }
     }
 }
