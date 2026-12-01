@@ -28,7 +28,7 @@
                 }
             }
 
-            //sellecting most recurring id's
+            //sellecting least recurring id's
             int[] leastRecurringId = new int[3];
             for (int i = 0; i < 3; i++)
             {
