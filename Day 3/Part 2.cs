@@ -68,7 +68,7 @@ namespace Part2
                             c,
                             d
                         };
-                        string key = string.Join(";",
+                        string key = string.Join(";", // I have no clue what this does other than generate a the same unique key of different rotation of the same square.
                             corners
                                 .OrderBy(p => p.X)
                                 .ThenBy(p => p.Y)
