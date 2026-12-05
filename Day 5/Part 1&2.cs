@@ -9,7 +9,7 @@ namespace Part_1
         //private static string[] _opperations = { "[9]","[*9]","[/ 2]","[1->9]","[oct]","[bksp]" };
         static void Main(string[] args)
         {
-            List<string[]> permutations = GetAllPermutationsOfOpperators(int.MaxValue); //chanse "int.MaxValue" to "3" for part 1
+            List<string[]> permutations = GetAllPermutationsOfOpperators(int.MaxValue); //chance "int.MaxValue" to "3" for part 1
             List<int> reachableNumbers = new List<int>();
             int sum = 0;
             
